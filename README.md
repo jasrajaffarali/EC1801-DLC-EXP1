@@ -31,7 +31,7 @@ endmodule
 
 
 ## TestBench Program
-
+```
 
 module tb;
     reg A, B;
@@ -62,7 +62,7 @@ module tb;
 endmodule
 
 
-
+```
 
 
 
